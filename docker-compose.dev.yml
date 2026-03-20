@@ -1,0 +1,24 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: livecrm-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: mastercrm
+      POSTGRES_PASSWORD: mastercrm_secret_2024
+      POSTGRES_DB: mastercrm
+    ports:
+      - "5433:5432"
+    volumes:
+      - livecrm_pg_data:/var/lib/postgresql/data
+      - ./backend/src/database/init.sql:/docker-entrypoint-initdb.d/001-init.sql:ro
+
+  redis:
+    image: redis:7
+    container_name: livecrm-redis
+    restart: unless-stopped
+    ports:
+      - "6379:6379"
+
+volumes:
+  livecrm_pg_data:

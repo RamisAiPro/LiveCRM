@@ -1,0 +1,1162 @@
+{
+  "video": "video-converted-1773756190726.mp4",
+  "metadata": {
+    "total_frames": 16947,
+    "fps": 20.8037182573222,
+    "width": 1790,
+    "height": 912,
+    "duration_sec": 814.6139930555555
+  },
+  "sampled_frames": [
+    {
+      "index": 0,
+      "second": 0.0,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_000000_00-00-00.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 104,
+      "second": 4.999106347895071,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_000104_00-00-05.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 208,
+      "second": 9.998212695790142,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_000208_00-00-10.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 312,
+      "second": 14.997319043685215,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_000312_00-00-15.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 416,
+      "second": 19.996425391580285,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_000416_00-00-20.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 520,
+      "second": 24.995531739475357,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_000520_00-00-25.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 624,
+      "second": 29.99463808737043,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_000624_00-00-30.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 728,
+      "second": 34.9937444352655,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_000728_00-00-35.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 832,
+      "second": 39.99285078316057,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_000832_00-00-40.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 936,
+      "second": 44.99195713105564,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_000936_00-00-45.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 1040,
+      "second": 49.991063478950714,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_001040_00-00-50.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 1144,
+      "second": 54.990169826845786,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_001144_00-00-55.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 1248,
+      "second": 59.98927617474086,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_001248_00-01-00.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 1352,
+      "second": 64.98838252263593,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_001352_00-01-05.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 1456,
+      "second": 69.987488870531,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_001456_00-01-10.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 1560,
+      "second": 74.98659521842607,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_001560_00-01-15.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 1664,
+      "second": 79.98570156632114,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_001664_00-01-20.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 1768,
+      "second": 84.98480791421622,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_001768_00-01-25.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 1872,
+      "second": 89.98391426211128,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_001872_00-01-30.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 1976,
+      "second": 94.98302061000636,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_001976_00-01-35.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 2080,
+      "second": 99.98212695790143,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_002080_00-01-40.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 2184,
+      "second": 104.98123330579651,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_002184_00-01-45.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 2288,
+      "second": 109.98033965369157,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_002288_00-01-50.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 2392,
+      "second": 114.97944600158664,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_002392_00-01-55.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 2496,
+      "second": 119.97855234948172,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_002496_00-02-00.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 2600,
+      "second": 124.97765869737678,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_002600_00-02-05.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 2704,
+      "second": 129.97676504527186,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_002704_00-02-10.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 2808,
+      "second": 134.97587139316693,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_002808_00-02-15.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 2912,
+      "second": 139.974977741062,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_002912_00-02-20.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 3016,
+      "second": 144.97408408895708,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_003016_00-02-25.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 3120,
+      "second": 149.97319043685215,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_003120_00-02-30.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 3224,
+      "second": 154.97229678474721,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_003224_00-02-35.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 3328,
+      "second": 159.97140313264228,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_003328_00-02-40.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 3432,
+      "second": 164.97050948053737,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_003432_00-02-45.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 3536,
+      "second": 169.96961582843244,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_003536_00-02-50.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 3640,
+      "second": 174.9687221763275,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_003640_00-02-55.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 3744,
+      "second": 179.96782852422257,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_003744_00-03-00.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 3848,
+      "second": 184.96693487211763,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_003848_00-03-05.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 3952,
+      "second": 189.96604122001273,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_003952_00-03-10.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 4056,
+      "second": 194.9651475679078,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_004056_00-03-15.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 4160,
+      "second": 199.96425391580286,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_004160_00-03-20.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 4264,
+      "second": 204.96336026369792,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_004264_00-03-25.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 4368,
+      "second": 209.96246661159302,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_004368_00-03-30.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 4472,
+      "second": 214.96157295948808,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_004472_00-03-35.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 4576,
+      "second": 219.96067930738315,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_004576_00-03-40.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 4680,
+      "second": 224.9597856552782,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_004680_00-03-45.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 4784,
+      "second": 229.95889200317328,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_004784_00-03-50.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 4888,
+      "second": 234.95799835106837,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_004888_00-03-55.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 4992,
+      "second": 239.95710469896343,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_004992_00-04-00.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 5096,
+      "second": 244.9562110468585,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_005096_00-04-05.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 5200,
+      "second": 249.95531739475356,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_005200_00-04-10.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 5304,
+      "second": 254.95442374264866,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_005304_00-04-15.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 5408,
+      "second": 259.9535300905437,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_005408_00-04-20.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 5512,
+      "second": 264.9526364384388,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_005512_00-04-25.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 5616,
+      "second": 269.95174278633385,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_005616_00-04-30.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 5720,
+      "second": 274.9508491342289,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_005720_00-04-35.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 5824,
+      "second": 279.949955482124,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_005824_00-04-40.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 5928,
+      "second": 284.9490618300191,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_005928_00-04-45.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 6032,
+      "second": 289.94816817791417,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_006032_00-04-50.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 6136,
+      "second": 294.94727452580923,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_006136_00-04-55.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 6240,
+      "second": 299.9463808737043,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_006240_00-05-00.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 6344,
+      "second": 304.94548722159936,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_006344_00-05-05.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 6448,
+      "second": 309.94459356949443,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_006448_00-05-10.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 6552,
+      "second": 314.9436999173895,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_006552_00-05-15.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 6656,
+      "second": 319.94280626528456,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_006656_00-05-20.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 6760,
+      "second": 324.9419126131796,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_006760_00-05-25.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 6864,
+      "second": 329.94101896107475,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_006864_00-05-30.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 6968,
+      "second": 334.9401253089698,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_006968_00-05-35.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 7072,
+      "second": 339.9392316568649,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_007072_00-05-40.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 7176,
+      "second": 344.93833800475994,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_007176_00-05-45.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 7280,
+      "second": 349.937444352655,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_007280_00-05-50.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 7384,
+      "second": 354.9365507005501,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_007384_00-05-55.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 7488,
+      "second": 359.93565704844514,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_007488_00-06-00.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 7592,
+      "second": 364.9347633963402,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_007592_00-06-05.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 7696,
+      "second": 369.93386974423527,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_007696_00-06-10.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 7800,
+      "second": 374.9329760921304,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_007800_00-06-15.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 7904,
+      "second": 379.93208244002545,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_007904_00-06-20.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 8008,
+      "second": 384.9311887879205,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_008008_00-06-25.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 8112,
+      "second": 389.9302951358156,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_008112_00-06-30.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 8216,
+      "second": 394.92940148371065,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_008216_00-06-35.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 8320,
+      "second": 399.9285078316057,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_008320_00-06-40.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 8424,
+      "second": 404.9276141795008,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_008424_00-06-45.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 8528,
+      "second": 409.92672052739584,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_008528_00-06-50.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 8632,
+      "second": 414.9258268752909,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_008632_00-06-55.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 8736,
+      "second": 419.92493322318603,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_008736_00-07-00.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 8840,
+      "second": 424.9240395710811,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_008840_00-07-05.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 8944,
+      "second": 429.92314591897616,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_008944_00-07-10.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 9048,
+      "second": 434.9222522668712,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_009048_00-07-15.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 9152,
+      "second": 439.9213586147663,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_009152_00-07-20.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 9256,
+      "second": 444.92046496266136,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_009256_00-07-25.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 9360,
+      "second": 449.9195713105564,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_009360_00-07-30.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 9464,
+      "second": 454.9186776584515,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_009464_00-07-35.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 9568,
+      "second": 459.91778400634655,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_009568_00-07-40.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 9672,
+      "second": 464.9168903542417,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_009672_00-07-45.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 9776,
+      "second": 469.91599670213674,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_009776_00-07-50.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 9880,
+      "second": 474.9151030500318,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_009880_00-07-55.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 9984,
+      "second": 479.91420939792687,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_009984_00-08-00.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 10088,
+      "second": 484.91331574582193,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_010088_00-08-05.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 10192,
+      "second": 489.912422093717,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_010192_00-08-10.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 10296,
+      "second": 494.91152844161206,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_010296_00-08-15.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 10400,
+      "second": 499.9106347895071,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_010400_00-08-20.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 10504,
+      "second": 504.90974113740225,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_010504_00-08-25.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 10608,
+      "second": 509.9088474852973,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_010608_00-08-30.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 10712,
+      "second": 514.9079538331923,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_010712_00-08-35.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 10816,
+      "second": 519.9070601810874,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_010816_00-08-40.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 10920,
+      "second": 524.9061665289825,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_010920_00-08-45.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 11024,
+      "second": 529.9052728768776,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_011024_00-08-50.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 11128,
+      "second": 534.9043792247727,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_011128_00-08-55.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 11232,
+      "second": 539.9034855726677,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_011232_00-09-00.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 11336,
+      "second": 544.9025919205628,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_011336_00-09-05.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 11440,
+      "second": 549.9016982684578,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_011440_00-09-10.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 11544,
+      "second": 554.900804616353,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_011544_00-09-15.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 11648,
+      "second": 559.899910964248,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_011648_00-09-20.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 11752,
+      "second": 564.8990173121431,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_011752_00-09-25.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 11856,
+      "second": 569.8981236600382,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_011856_00-09-30.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 11960,
+      "second": 574.8972300079332,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_011960_00-09-35.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 12064,
+      "second": 579.8963363558283,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_012064_00-09-40.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 12168,
+      "second": 584.8954427037233,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_012168_00-09-45.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 12272,
+      "second": 589.8945490516185,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_012272_00-09-50.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 12376,
+      "second": 594.8936553995135,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_012376_00-09-55.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 12480,
+      "second": 599.8927617474086,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_012480_00-10-00.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 12584,
+      "second": 604.8918680953036,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_012584_00-10-05.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 12688,
+      "second": 609.8909744431987,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_012688_00-10-10.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 12792,
+      "second": 614.8900807910939,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_012792_00-10-15.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 12896,
+      "second": 619.8891871389889,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_012896_00-10-20.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 13000,
+      "second": 624.888293486884,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_013000_00-10-25.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 13104,
+      "second": 629.887399834779,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_013104_00-10-30.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 13208,
+      "second": 634.8865061826741,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_013208_00-10-35.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 13312,
+      "second": 639.8856125305691,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_013312_00-10-40.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 13416,
+      "second": 644.8847188784642,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_013416_00-10-45.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 13520,
+      "second": 649.8838252263592,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_013520_00-10-50.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 13624,
+      "second": 654.8829315742544,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_013624_00-10-55.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 13728,
+      "second": 659.8820379221495,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_013728_00-11-00.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 13832,
+      "second": 664.8811442700445,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_013832_00-11-05.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 13936,
+      "second": 669.8802506179396,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_013936_00-11-10.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 14040,
+      "second": 674.8793569658346,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_014040_00-11-15.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 14144,
+      "second": 679.8784633137298,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_014144_00-11-20.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 14248,
+      "second": 684.8775696616248,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_014248_00-11-25.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 14352,
+      "second": 689.8766760095199,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_014352_00-11-30.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 14456,
+      "second": 694.8757823574149,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_014456_00-11-35.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 14560,
+      "second": 699.87488870531,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_014560_00-11-40.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 14664,
+      "second": 704.8739950532051,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_014664_00-11-45.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 14768,
+      "second": 709.8731014011001,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_014768_00-11-50.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 14872,
+      "second": 714.8722077489953,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_014872_00-11-55.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 14976,
+      "second": 719.8713140968903,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_014976_00-12-00.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 15080,
+      "second": 724.8704204447854,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_015080_00-12-05.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 15184,
+      "second": 729.8695267926804,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_015184_00-12-10.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 15288,
+      "second": 734.8686331405755,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_015288_00-12-15.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 15392,
+      "second": 739.8677394884705,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_015392_00-12-20.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 15496,
+      "second": 744.8668458363657,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_015496_00-12-25.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 15600,
+      "second": 749.8659521842608,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_015600_00-12-30.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 15704,
+      "second": 754.8650585321558,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_015704_00-12-35.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 15808,
+      "second": 759.8641648800509,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_015808_00-12-40.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 15912,
+      "second": 764.8632712279459,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_015912_00-12-45.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 16016,
+      "second": 769.862377575841,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_016016_00-12-50.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 16120,
+      "second": 774.861483923736,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_016120_00-12-55.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 16224,
+      "second": 779.8605902716312,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_016224_00-13-00.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 16328,
+      "second": 784.8596966195262,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_016328_00-13-05.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 16432,
+      "second": 789.8588029674213,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_016432_00-13-10.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 16536,
+      "second": 794.8579093153164,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_016536_00-13-15.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 16640,
+      "second": 799.8570156632114,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_016640_00-13-20.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 16744,
+      "second": 804.8561220111065,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_016744_00-13-25.jpg",
+      "kind": "sample",
+      "score": null
+    },
+    {
+      "index": 16848,
+      "second": 809.8552283590016,
+      "path": "analysis\\video_review_v3\\sampled_frames\\sample_016848_00-13-30.jpg",
+      "kind": "sample",
+      "score": null
+    }
+  ],
+  "scene_frames": [
+    {
+      "index": 15302,
+      "second": 735.5415897643306,
+      "path": "analysis\\video_review_v3\\scene_frames\\scene_015302_00-12-16.jpg",
+      "kind": "scene",
+      "score": 0.5475176851099157
+    }
+  ]
+}
