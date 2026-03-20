@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react'
 import { Space, Card, Button, Table, Select, DatePicker, Row, Col, Statistic, message } from 'antd'
 import { DownloadOutlined } from '@ant-design/icons'
 import { useAuthStore } from '../stores/authStore'
+import { apiUrl } from '../api/api'
 
 type ReportType = 'orders' | 'sales' | 'products' | 'debts' | 'time-control' | 'advertising' | 'calls'
 
@@ -20,7 +21,7 @@ function AnalyticsPage() {
       const params = new URLSearchParams()
       if (range?.[0]) params.set('dateFrom', range[0].toISOString())
       if (range?.[1]) params.set('dateTo', range[1].toISOString())
-      const res = await fetch(`/api/reports/${reportType}?${params.toString()}`, {
+      const res = await fetch(apiUrl(`/api/reports/${reportType}?${params.toString()}`), {
         headers: { Authorization: `Bearer ${token}` },
       })
       if (!res.ok) throw new Error('failed')

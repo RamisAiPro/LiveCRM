@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { Space, Card, Button, Table, Input, message, Spin, Tag } from 'antd'
 import { PlusOutlined } from '@ant-design/icons'
 import { useAuthStore } from '../stores/authStore'
+import { apiUrl } from '../api/api'
 
 interface SalesReceipt {
   id: string
@@ -26,7 +27,7 @@ function SalesPage() {
       try {
         const params = new URLSearchParams()
         if (search.trim()) params.set('status', search.trim())
-        const res = await fetch(`/api/sales/receipts?${params.toString()}`, {
+        const res = await fetch(apiUrl(`/api/sales/receipts?${params.toString()}`), {
           headers: { Authorization: `Bearer ${token}` },
           signal: controller.signal,
         })

@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { Space, Card, Table, Button, Input, Modal, Form, message, InputNumber } from 'antd'
 import { PlusOutlined } from '@ant-design/icons'
 import { useAuthStore } from '../stores/authStore'
+import { apiUrl } from '../api/api'
 
 function AnnouncementsPage() {
   const { token, user } = useAuthStore()
@@ -20,7 +21,7 @@ function AnnouncementsPage() {
     try {
       const params = new URLSearchParams()
       if (search.trim()) params.set('search', search.trim())
-      const res = await fetch(`/api/announcements?${params.toString()}`, {
+      const res = await fetch(apiUrl(`/api/announcements?${params.toString()}`), {
         headers: { Authorization: `Bearer ${token}` },
       })
       if (!res.ok) throw new Error('failed')
@@ -40,7 +41,7 @@ function AnnouncementsPage() {
   const create = async () => {
     if (!token) return
     const values = await form.validateFields()
-    const res = await fetch('/api/announcements', {
+    const res = await fetch(apiUrl('/api/announcements'), {
       method: 'POST',
       headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' },
       body: JSON.stringify({
@@ -58,7 +59,7 @@ function AnnouncementsPage() {
   const update = async () => {
     if (!token || !editing) return
     const values = await editForm.validateFields()
-    const res = await fetch(`/api/announcements/${editing.id}`, {
+    const res = await fetch(apiUrl(`/api/announcements/${editing.id}`), {
       method: 'PUT',
       headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' },
       body: JSON.stringify(values),

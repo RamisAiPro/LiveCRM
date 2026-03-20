@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { Card, Row, Col, Statistic, Table, Space, Button, message, Spin } from 'antd'
 import { FileTextOutlined, DollarOutlined, TeamOutlined, CheckCircleOutlined } from '@ant-design/icons'
 import { useAuthStore } from '../stores/authStore'
+import { apiUrl } from '../api/api'
 
 interface DashboardData {
   today_orders: number
@@ -20,7 +21,7 @@ function DashboardPage() {
 
     const fetchDashboard = async () => {
       try {
-        const response = await fetch('/api/dashboard/summary', {
+        const response = await fetch(apiUrl('/api/dashboard/summary'), {
           headers: { Authorization: `Bearer ${token}` },
         })
         if (response.ok) {

@@ -9,7 +9,7 @@ pnpm-debug.log*
 /backend/dist/
 /frontend/dist/
 /frontend/build/
-/frontend/.vite/
+
 
 # Environment variables
 .env
