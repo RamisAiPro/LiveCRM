@@ -18,6 +18,21 @@ import { SettingsModule } from './modules/settings/settings.module';
 import { DashboardModule } from './modules/dashboard/dashboard.module';
 import { WebsocketModule } from './websocket/websocket.module';
 
+const databaseUrl =
+  process.env.DATABASE_URL ||
+  process.env.POSTGRES_URL ||
+  process.env.POSTGRES_URL_NON_POOLING;
+
+const databaseHost = process.env.DB_HOST || process.env.POSTGRES_HOST || 'localhost';
+const databasePort = parseInt(process.env.DB_PORT || process.env.POSTGRES_PORT || '5433');
+const databaseUsername = process.env.DB_USERNAME || process.env.POSTGRES_USER || 'mastercrm';
+const databasePassword =
+  process.env.DB_PASSWORD || process.env.POSTGRES_PASSWORD || 'mastercrm_secret_2024';
+const databaseName = process.env.DB_DATABASE || process.env.POSTGRES_DATABASE || 'mastercrm';
+const useSsl =
+  ['1', 'true', 'yes'].includes((process.env.DB_SSL || process.env.POSTGRES_SSL || '').toLowerCase()) ||
+  /supabase\.co|pooler\.supabase\.com/i.test(`${databaseUrl ?? ''} ${databaseHost}`);
+
 @Module({
   imports: [
     ConfigModule.forRoot({
@@ -26,11 +41,16 @@ import { WebsocketModule } from './websocket/websocket.module';
     }),
     TypeOrmModule.forRoot({
       type: 'postgres',
-      host: process.env.DB_HOST || 'localhost',
-      port: parseInt(process.env.DB_PORT || '5433'),
-      username: process.env.DB_USERNAME || 'mastercrm',
-      password: process.env.DB_PASSWORD || 'mastercrm_secret_2024',
-      database: process.env.DB_DATABASE || 'mastercrm',
+      ...(databaseUrl
+        ? { url: databaseUrl }
+        : {
+            host: databaseHost,
+            port: databasePort,
+            username: databaseUsername,
+            password: databasePassword,
+            database: databaseName,
+          }),
+      ssl: useSsl ? { rejectUnauthorized: false } : false,
       autoLoadEntities: true,
       synchronize: false,
       logging: process.env.NODE_ENV === 'development' ? ['error'] : false,
