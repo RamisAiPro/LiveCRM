@@ -5,6 +5,7 @@ import { DocumentBuilder, SwaggerModule } from '@nestjs/swagger';
 
 async function bootstrap() {
   const app = await NestFactory.create(AppModule);
+  const port = Number(process.env.PORT || process.env.BACKEND_PORT || 3000);
   const allowedOrigins = (process.env.CORS_ORIGIN || process.env.FRONTEND_URL || '')
     .split(',')
     .map((origin) => origin.trim())
@@ -28,7 +29,7 @@ async function bootstrap() {
   const doc = SwaggerModule.createDocument(app, config);
   SwaggerModule.setup('api/docs', app, doc);
 
-  await app.listen(process.env.BACKEND_PORT || 3000);
-  console.log(`Backend running on port ${process.env.BACKEND_PORT || 3000}`);
+  await app.listen(port);
+  console.log(`Backend running on port ${port}`);
 }
 bootstrap();
