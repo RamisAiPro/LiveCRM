@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react'
 import { Table, Button, Space, Card, Input, Tag, Drawer, Form, Select, message, Tabs, Empty, Spin, Timeline, Divider } from 'antd'
 import { PlusOutlined, EyeOutlined, PrinterOutlined } from '@ant-design/icons'
 import { useAuthStore } from '../stores/authStore'
+import { apiUrl } from '../api/api'
 
 interface Order {
   id: string
@@ -48,7 +49,7 @@ function OrdersPage() {
 
   useEffect(() => {
     if (!token) return
-    fetch('/api/orders/statuses', { headers: { Authorization: `Bearer ${token}` } })
+    fetch(apiUrl('/api/orders/statuses'), { headers: { Authorization: `Bearer ${token}` } })
       .then((r) => r.ok ? r.json() : [])
       .then((data) => setStatuses(Array.isArray(data) ? data : []))
       .catch(() => setStatuses([]))
@@ -61,7 +62,7 @@ function OrdersPage() {
       if (searchText) params.append('search', searchText)
       if (filterStatus) params.append('statusId', filterStatus)
 
-      const response = await fetch(`/api/orders?${params}`, {
+      const response = await fetch(apiUrl(`/api/orders?${params}`), {
         headers: { Authorization: `Bearer ${token}` },
       })
       if (response.ok) {
@@ -87,7 +88,7 @@ function OrdersPage() {
   const loadOrderDetails = async (orderId: string) => {
     if (!token) return
     try {
-      const res = await fetch(`/api/orders/${orderId}`, {
+      const res = await fetch(apiUrl(`/api/orders/${orderId}`), {
         headers: { Authorization: `Bearer ${token}` },
       })
       if (!res.ok) throw new Error('failed')
@@ -247,7 +248,7 @@ function OrdersPage() {
                         type="primary"
                         onClick={async () => {
                           if (!token || !selectedOrder) return
-                          const res = await fetch(`/api/orders/${selectedOrder.id}/items`, {
+                          const res = await fetch(apiUrl(`/api/orders/${selectedOrder.id}/items`), {
                             method: 'POST',
                             headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' },
                             body: JSON.stringify(newItem),
@@ -277,7 +278,7 @@ function OrdersPage() {
                               size="small"
                               onClick={async () => {
                                 if (!token) return
-                                const res = await fetch(`/api/orders/${selectedOrder.id}/items/${rec.id}`, {
+                                const res = await fetch(apiUrl(`/api/orders/${selectedOrder.id}/items/${rec.id}`), {
                                   method: 'DELETE',
                                   headers: { Authorization: `Bearer ${token}` },
                                 })
@@ -324,7 +325,7 @@ function OrdersPage() {
                         type="primary"
                         onClick={async () => {
                           if (!token || !selectedOrder || !newComment.trim()) return
-                          const res = await fetch(`/api/orders/${selectedOrder.id}/comments`, {
+                          const res = await fetch(apiUrl(`/api/orders/${selectedOrder.id}/comments`), {
                             method: 'POST',
                             headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' },
                             body: JSON.stringify({ comment: newComment }),
@@ -342,7 +343,7 @@ function OrdersPage() {
                       <Button
                         onClick={async () => {
                           if (!token || !selectedOrder || !newPhotoUrl.trim()) return
-                          const res = await fetch(`/api/orders/${selectedOrder.id}/photos`, {
+                          const res = await fetch(apiUrl(`/api/orders/${selectedOrder.id}/photos`), {
                             method: 'POST',
                             headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' },
                             body: JSON.stringify({ file_url: newPhotoUrl }),
@@ -370,7 +371,7 @@ function OrdersPage() {
               <Button
                 onClick={async () => {
                   if (!token || !selectedOrder) return
-                  const res = await fetch(`/api/orders/${selectedOrder.id}`, {
+                  const res = await fetch(apiUrl(`/api/orders/${selectedOrder.id}`), {
                     method: 'PUT',
                     headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' },
                     body: JSON.stringify({ paid_amount: Number(orderDetails?.total_amount || 0), payment_state: 'paid' }),
@@ -389,7 +390,7 @@ function OrdersPage() {
                 options={statuses.map((s) => ({ label: s.name, value: s.id }))}
                 onChange={async (statusId) => {
                   if (!token || !selectedOrder) return
-                  const res = await fetch(`/api/orders/${selectedOrder.id}/status`, {
+                  const res = await fetch(apiUrl(`/api/orders/${selectedOrder.id}/status`), {
                     method: 'POST',
                     headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' },
                     body: JSON.stringify({ status_id: statusId }),

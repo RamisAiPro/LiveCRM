@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { Space, Card, Table, Button, Input, Tag, message, Modal, Form, Select } from 'antd'
 import { PlusOutlined, PhoneOutlined } from '@ant-design/icons'
 import { useAuthStore } from '../stores/authStore'
+import { apiUrl } from '../api/api'
 
 function CallsPage() {
   const { token, user } = useAuthStore()
@@ -18,7 +19,7 @@ function CallsPage() {
     try {
       const params = new URLSearchParams()
       if (search.trim()) params.set('phone', search.trim())
-      const res = await fetch(`/api/calls?${params.toString()}`, {
+      const res = await fetch(apiUrl(`/api/calls?${params.toString()}`), {
         headers: { Authorization: `Bearer ${token}` },
       })
       if (!res.ok) throw new Error('failed')
@@ -37,7 +38,7 @@ function CallsPage() {
 
   const createCounterparty = async (call: any) => {
     if (!token) return
-    const res = await fetch(`/api/calls/${call.id}/create-counterparty`, {
+    const res = await fetch(apiUrl(`/api/calls/${call.id}/create-counterparty`), {
       method: 'POST',
       headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' },
       body: JSON.stringify({ full_name: counterpartyName || undefined }),
@@ -50,7 +51,7 @@ function CallsPage() {
 
   const createOrder = async (call: any) => {
     if (!token || !orderLocation) return message.error('Выберите локацию')
-    const res = await fetch(`/api/calls/${call.id}/create-order`, {
+    const res = await fetch(apiUrl(`/api/calls/${call.id}/create-order`), {
       method: 'POST',
       headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' },
       body: JSON.stringify({ location_id: orderLocation }),
@@ -72,7 +73,7 @@ function CallsPage() {
           icon={<PlusOutlined />}
           onClick={async () => {
             if (!token) return
-            const res = await fetch('/api/calls', {
+            const res = await fetch(apiUrl('/api/calls'), {
               method: 'POST',
               headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' },
               body: JSON.stringify({

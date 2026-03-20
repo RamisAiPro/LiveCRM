@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { Space, Card, Button, Table, Input, Tag, message, Spin } from 'antd'
 import { PlusOutlined } from '@ant-design/icons'
 import { useAuthStore } from '../stores/authStore'
+import { apiUrl } from '../api/api'
 
 interface Counterparty {
   id: string
@@ -26,7 +27,7 @@ function CounterpartiesPage() {
       try {
         const params = new URLSearchParams()
         if (search.trim()) params.set('search', search.trim())
-        const res = await fetch(`/api/counterparties?${params.toString()}`, {
+        const res = await fetch(apiUrl(`/api/counterparties?${params.toString()}`), {
           headers: { Authorization: `Bearer ${token}` },
           signal: controller.signal,
         })

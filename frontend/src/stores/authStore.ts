@@ -1,4 +1,5 @@
 import { create } from 'zustand'
+import { apiUrl } from '../api/api'
 
 interface User {
   id: string
@@ -28,7 +29,7 @@ export const useAuthStore = create<AuthStore>((set) => {
     
     login: async (email: string, password: string) => {
       try {
-        const response = await fetch('/api/auth/login', {
+        const response = await fetch(apiUrl('/api/auth/login'), {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ email, password }),

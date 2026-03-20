@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { Space, Card, Button, Table, Tag, message, Spin } from 'antd'
 import { PlusOutlined } from '@ant-design/icons'
 import { useAuthStore } from '../stores/authStore'
+import { apiUrl } from '../api/api'
 
 interface TaskItem {
   id: string
@@ -25,7 +26,7 @@ function TasksPage() {
     const load = async () => {
       setLoading(true)
       try {
-        const res = await fetch('/api/tasks', {
+        const res = await fetch(apiUrl('/api/tasks'), {
           headers: { Authorization: `Bearer ${token}` },
           signal: controller.signal,
         })

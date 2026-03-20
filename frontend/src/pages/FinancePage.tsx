@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react'
 import { Space, Card, Button, Table, Row, Col, Statistic, message, Spin, Tag } from 'antd'
 import { PlusOutlined, DollarOutlined } from '@ant-design/icons'
 import { useAuthStore } from '../stores/authStore'
+import { apiUrl } from '../api/api'
 
 interface Cashbox {
   id: string
@@ -31,8 +32,8 @@ function FinancePage() {
       setLoading(true)
       try {
         const [cbRes, txRes] = await Promise.all([
-          fetch('/api/finance/cashboxes', { headers: { Authorization: `Bearer ${token}` }, signal: controller.signal }),
-          fetch('/api/finance/transactions?limit=50', { headers: { Authorization: `Bearer ${token}` }, signal: controller.signal }),
+          fetch(apiUrl('/api/finance/cashboxes'), { headers: { Authorization: `Bearer ${token}` }, signal: controller.signal }),
+          fetch(apiUrl('/api/finance/transactions?limit=50'), { headers: { Authorization: `Bearer ${token}` }, signal: controller.signal }),
         ])
         if (!cbRes.ok || !txRes.ok) throw new Error('failed')
         const cbData = await cbRes.json()
