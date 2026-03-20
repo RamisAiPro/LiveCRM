@@ -19,6 +19,29 @@ interface AuthStore {
   setToken: (token: string | null) => void
 }
 
+const getLoginErrorMessage = async (response: Response) => {
+  const contentType = response.headers.get('content-type') ?? ''
+
+  if (response.status === 405 || contentType.includes('text/html')) {
+    return 'API авторизации недоступен. Проверьте VITE_API_BASE_URL на фронтенде и CORS_ORIGIN на бэкенде.'
+  }
+
+  if (contentType.includes('application/json')) {
+    const data = await response.json().catch(() => null)
+    const message =
+      typeof data?.message === 'string'
+        ? data.message
+        : Array.isArray(data?.message)
+          ? data.message.join(', ')
+          : null
+
+    if (message) return message
+  }
+
+  const text = await response.text().catch(() => '')
+  return text || 'Ошибка входа'
+}
+
 export const useAuthStore = create<AuthStore>((set) => {
   const savedToken = localStorage.getItem('token')
   const savedUser = localStorage.getItem('user')
@@ -34,7 +57,9 @@ export const useAuthStore = create<AuthStore>((set) => {
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ email, password }),
         })
-        if (!response.ok) throw new Error('Login failed')
+        if (!response.ok) {
+          throw new Error(await getLoginErrorMessage(response))
+        }
         const data = await response.json()
         set({ user: data.user, token: data.access_token })
         localStorage.setItem('token', data.access_token)

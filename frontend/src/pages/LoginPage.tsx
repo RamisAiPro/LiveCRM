@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { Form, Input, Button, Card, Space, message } from 'antd'
+import { Form, Input, Button, Card, message } from 'antd'
 import { useNavigate } from 'react-router-dom'
 import { useAuthStore } from '../stores/authStore'
 
@@ -15,7 +15,7 @@ function LoginPage() {
       message.success('Успешный вход')
       navigate('/dashboard')
     } catch (error) {
-      message.error('Ошибка входа')
+      message.error(error instanceof Error ? error.message : 'Ошибка входа')
     } finally {
       setLoading(false)
     }
